@@ -1,0 +1,19 @@
+{
+  "name": "menopause-joint-pain-starter",
+  "displayName": "Menopause Joint Pain, Aches & Frozen Shoulder - Free Starter",
+  "version": "1.0.0",
+  "description": "A warm, evidence-based introduction to joint pain, aches and stiffness in perimenopause and after menopause for women in Canada and the United States: why joints ache around menopause, how common it is, what else adds up at this stage, why it matters, a quick joint check-in that never diagnoses, and the warning signs that need a doctor. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/menopause-joint-pain-starter",
+  "supportUrl": "https://github.com/Kev-Dani/menopause-joint-pain-starter/issues",
+  "keywords": [
+    "menopause",
+    "perimenopause",
+    "joint pain",
+    "frozen shoulder",
+    "arthritis",
+    "women's health"
+  ]
+}
